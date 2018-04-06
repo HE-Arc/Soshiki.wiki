@@ -1,1 +1,1 @@
-Wiki Soshiki
+~( o.o)~
