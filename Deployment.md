@@ -1,1 +1,1 @@
-WIP
+This page is based on @osaris [presentation](http://slides.com/osaris/deploiement-applis-web?token=h9B4QkBN).
