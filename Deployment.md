@@ -1,4 +1,4 @@
-> This page is based on [@osaris](https://github.com/osaris)' [presentation](http://slides.com/osaris/deploiement-applis-web?token=h9B4QkBN).
+> **This page is based on [@osaris](https://github.com/osaris)' [presentation](http://slides.com/osaris/deploiement-applis-web?token=h9B4QkBN).**
 
 # Requirements
 * [Ruby should be installed on your machine](https://www.ruby-lang.org/en/documentation/installation/)
